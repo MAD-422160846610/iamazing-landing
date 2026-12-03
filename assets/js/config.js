@@ -76,7 +76,7 @@ window.IAMC = {
   ],
 
   faq: [
-    { q: '¿Cuánto cuesta?', a: 'Los planes van desde 120 USD al mes por 5 horas de video terminado. Los detalles están en la sección de planes del portafolio.' },
+    { q: '¿Cuánto cuesta?', a: 'Para contenido corto, los planes van desde 120 USD al mes por 5 horas de video terminado. La edición de prédicas es aparte: 96 USD por semana (una prédica de hasta 30 min + 3 reels). Los detalles están en la sección de planes del portafolio.' },
     { q: '¿Cuánto tardan en entregar?', a: '72 horas por tanda de material, desde que recibimos los archivos completos.' },
     { q: '¿Qué incluye la prueba de trabajo?', a: 'Una pieza real (short, fragmento long-form, miniatura o motion) hecha con tu propio material, al 50 % de su precio normal. Puede llevar marca de agua. Si el pedido es muy complejo, te mostramos una referencia o una muestra corta.' },
     { q: '¿Cuántas revisiones incluye?', a: 'Dos rondas de ajustes en los niveles Augmentado y Profesional.' },
@@ -105,7 +105,7 @@ window.IAMC = {
     { id: 'pro', label: 'Profesional', desc: 'Dirección creativa humana completa sobre el sistema. Máximo control de calidad.' }
   ],
   plans: [
-    { name: 'Starter', hours: '5 h de video / mes', note: '≈ 15–20 reels o shorts', price: { ia: 120, aug: 156, pro: 343 },
+    { name: 'Starter', hours: '5 h de video / mes', note: 'Reels, shorts y clips cortos', price: { ia: 120, aug: 156, pro: 343 },
       items: ['Guion estructurado + voz sintética', 'Edición automatizada con HyperFrames', 'Entrega en 72 h por tanda'] },
     { name: 'Creator', hours: '10 h de video / mes', note: 'Producción continua multiformato', price: { ia: 240, aug: 312, pro: 685 }, featured: true,
       items: ['Control de calidad editorial', 'Subtítulos dinámicos + doblaje', 'Horas acumulables hasta 3 meses'] },
