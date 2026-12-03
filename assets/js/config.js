@@ -76,7 +76,7 @@ window.IAMC = {
   ],
 
   faq: [
-    { q: '¿Cuánto cuesta?', a: 'Para contenido corto, los planes van desde 120 USD al mes por 5 horas de video terminado. La edición de prédicas es aparte: 96 USD por semana (una prédica de hasta 30 min + 3 reels). Los detalles están en la sección de planes del portafolio.' },
+    { q: '¿Cuánto cuesta?', a: 'Para contenido corto, los planes van desde 120 USD al mes por 5 horas de video terminado. La edición de videos largos es aparte: 96 USD por semana (un video de hasta 30 min + 3 reels). Los detalles están en la sección de planes del portafolio.' },
     { q: '¿Cuánto tardan en entregar?', a: '72 horas por tanda de material, desde que recibimos los archivos completos.' },
     { q: '¿Qué incluye la prueba de trabajo?', a: 'Una pieza real (short, fragmento long-form, miniatura o motion) hecha con tu propio material, al 50 % de su precio normal. Puede llevar marca de agua. Si el pedido es muy complejo, te mostramos una referencia o una muestra corta.' },
     { q: '¿Cuántas revisiones incluye?', a: 'Dos rondas de ajustes en los niveles Augmentado y Profesional.' },
